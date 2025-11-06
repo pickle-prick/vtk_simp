@@ -5,7 +5,7 @@ set -e
 VTK_INCLUDE_DIR="/usr/include/vtk"
 VTK_LIB_DIR="/usr/lib"
 
-VTK_LIBS=(
+VTK_MODULES=(
   -lvtkCommonColor
   -lvtkCommonCore
   -lvtkCommonDataModel
@@ -21,6 +21,6 @@ VTK_LIBS=(
 )
 
 CXXFLAGS="-I$VTK_INCLUDE_DIR"
-LDFLAGS="-L$VTK_LIB_DIR ${VTK_LIBS[*]}"
+LDFLAGS="-L$VTK_LIB_DIR ${VTK_MODULES[*]}"
 
 g++ $CXXFLAGS -o ./build/main ./src/main.cpp $LDFLAGS 

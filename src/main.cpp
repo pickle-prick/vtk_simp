@@ -24,8 +24,10 @@ int main(void)
   vtkNew<vtkNamedColors> colors;
 
   // Set the background color.
-  std::array<unsigned char, 4> bkg{{26, 51, 102, 255}};
-  colors->SetColor("BkgColor", bkg.data());
+  // std::array<unsigned char, 4> bkg{{26, 51, 102, 255}};
+  // colors->SetColor("BkgColor", bkg.data());
+  unsigned char bkg[4] = {26, 61, 201, 255};
+  colors->SetColor("BkgColor", bkg);
 
   // This creates a polygonal cylinder model with eight circumferential facets
   // (i.e, in practice an octagonal prism).
